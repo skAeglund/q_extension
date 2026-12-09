@@ -1,0 +1,5 @@
+12:43:53 cdbexplore: nc3_london_white.pgn, 19 positions, White's repertoire. Asking ChessDB about each.
+12:44:23 Survey: 2 positions to explore (1 line ends, 1 decisions); 31 requests in 0m30s. Scores from White's side.
+12:44:23   1.Nc3 d5 2.d4 Nf6 3.Bf4 e6 4.e3 Bd6 5.Qf3 Bxf4 6.Qxf4 O-O (decision): best h4 +0.28; mine g4 +0.15 vs h4 +0.28, stored line 9
+12:44:23   1.Nc3 d5 2.d4 Nf6 3.Bf4 e6 4.e3 Bd6 5.Qf3 Bxf4 6.Qxf4 O-O 7.g4 e5 (line end): best dxe5 +2.28, stored line 8
+12:44:25 cdbexplore: nc3_london_white.pgn, 19 positions, White's repertoire. Asking ChessDB about each.
